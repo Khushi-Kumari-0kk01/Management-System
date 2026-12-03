@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🎓 EventPro</h2>
+
+    <a href="#dashboard">Dashboard</a>
+    <a href="#events">Manage Events</a>
+    <a href="#students">Students</a>
+    <a href="#budget">Budget Management</a>
+</div>
+
+<main class="main">
+
+    <header>
+        <h1>College Event Management</h1>
+        <p>Admin Dashboard | Welcome Admin</p>
+    </header>
+
+    <section id="dashboard">
+        <h2>Dashboard Overview</h2>
+
+        <div class="stats">
+            <div class="card">
+                <h3>Total Events</h3>
+                <p id="totalEvents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Budget</h3>
+                <p id="totalBudget">₹0</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="events">
+        <h2>Manage Events</h2>
+
+        <form id="eventForm">
+            <input type="text" id="eventName"
+                placeholder="Event Name" required>
+
+            <input type="date" id="eventDate" required>
+
+            <input type="number" id="eventBudget"
+                placeholder="Event Budget (₹)" min="0" required>
+
+            <button type="submit">Add Event</button>
+        </form>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Date</th>
+                        <th>Budget</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="eventList"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="students">
+        <h2>Student Registration</h2>
+
+        <form id="studentForm">
+            <input type="text" id="studentName"
+                placeholder="Student Name" required>
+
+            <input type="email" id="studentEmail"
+                placeholder="Student Email" required>
+
+            <select id="studentEvent" required>
+                <option value="">Select Event</option>
+            </select>
+
+            <button type="submit">Register Student</button>
+        </form>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Event</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentList"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="budget">
+        <h2>Budget Management</h2>
+        <div class="budget-box">
+            <h3>Total Allocated Budget</h3>
+            <p id="budgetDisplay">₹0</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 EventPro | College Event Management System</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
